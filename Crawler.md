@@ -14,4 +14,4 @@
 
 1. Clone the repo into the EC2 instance and cd into crawler-src/crawler folder
 2. Add configuration details into a json file (config.json)
-3. run the command 'nohup scrapy crawl gen-crawler -s JOBDIR=jobs/<job name> -a config=\<config file\> > jobs/std.out 2> jobs/std.err < /dev/null &' to start crawling
+3. run the command 'nohup scrapy crawl gen-crawler -s JOBDIR=jobs/<job name> -a config=\<config file\> > jobs/std.out 2> jobs/std.err < /dev/null &' to start the crawling process in the background
