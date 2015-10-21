@@ -2,6 +2,7 @@
 
 1. [scrapy](http://scrapy.org/)
 2. [BeautifulSoup](https://pypi.python.org/pypi/beautifulsoup4/4.4.0)
+3. [html2text] (https://github.com/aaronsw/html2text)
 
 ### AWS setup
 
