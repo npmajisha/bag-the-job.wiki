@@ -2,7 +2,7 @@
 * [Python 3] (https://www.python.org/downloads/release/python-342/)
 * [boto3] (http://boto3.readthedocs.org/en/latest/guide/quickstart.html)
 * [BeautifulSoup4] (https://pypi.python.org/pypi/beautifulsoup4/4.4.0)
-
+* [html2text] (https://github.com/aaronsw/html2text)
 #### AWS Setup
 * See the setup for crawler [here] (https://github.com/npmajisha/bag-the-job/wiki/Crawler#aws-setup)
 * In addition, create an S3 bucket for the extracted content
