@@ -5,8 +5,8 @@
 
 ### AWS setup
 
-1. Create a new EC2 instance with a dedicated role
-2. Add EC2 and S3 full access to the role
+1. Create IAM role and provide EC2 and S3 permissions to the role
+2. Create a new EC2 instance and provide the role created above as IAM role
 3. ssh to the EC2 instance and install required packages
 4. Create an S3 bucket to store crawled pages
 
