@@ -1,6 +1,7 @@
 #### Prerequisites
 1. EC2 instance with a security group that permits TCP calls on port 8983
 2. jdk and jre installed in EC2 instance
+3. [pysolr] (https://pypi.python.org/pypi/pysolr)
 
 #### Installation
 1. Download the latest version of Lucene Solr [here] (http://lucene.apache.org/solr/mirrors-solr-latest-redir.html) and install it in EC2 instance
